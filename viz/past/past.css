@@ -48,7 +48,7 @@ div#the-map {
   position: relative;
   text-align: center;
 }
-div#the-map svg path, input, select, label { cursor: pointer; }
+svg path, input, select, label { cursor: pointer; }
 
 div#the-map div.overlay {
   position: absolute;
